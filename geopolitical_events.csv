@@ -1,0 +1,20 @@
+year,event,region,oil_price_change_pct,global_market_reaction,india_impact_level,strait_hormuz_risk,duration_months
+1973,Yom Kippur War + OPEC Embargo,Middle East,400.0,Severe Crash,High,Low,12
+1979,Iranian Revolution,Iran,100.0,Global Recession,High,Medium,18
+1980,Iran-Iraq War Begins,Gulf,30.0,Recession,High,High,96
+1990,Gulf War / Iraq invades Kuwait,Gulf,100.0,Market Crash,High,High,8
+1991,Gulf War Resolution,Gulf,-50.0,Market Rally,Medium,Low,3
+2001,9/11 Attacks,USA,10.0,Severe Crash,Medium,Low,2
+2003,Iraq War,Iraq,15.0,Moderate Drop,Medium,Low,24
+2006,Israel-Lebanon War,Lebanon,5.0,Minor Drop,Low,Low,2
+2011,Arab Spring / Libya War,North Africa,20.0,Moderate Drop,Medium,Low,12
+2012,Iran Nuclear Sanctions Escalation,Iran,8.0,Moderate,Medium,High,24
+2014,ISIS Rise in Iraq/Syria,Iraq/Syria,5.0,Moderate,Low,Low,36
+2019,Abqaiq-Khurais Drone Attack (Saudi),Saudi Arabia,15.0,Spike then recovery,Medium,Low,1
+2019,Iran Tanker Seizures / Hormuz Tensions,Iran/Gulf,8.0,Market Concern,Medium,High,6
+2020,US kills Qasem Soleimani,Iran/Iraq,4.0,Brief Spike,Low,Medium,1
+2022,Russia-Ukraine War,Eastern Europe,70.0,Global Shock,High,Low,36
+2023,Hamas-Israel War Begins Oct 7,Israel/Gaza,5.0,Market Concern,Medium,Low,18
+2024,Iran Direct Attack on Israel (Apr 13),Iran/Israel,3.0,Risk Spike,Medium,High,1
+2024,Israel Strikes Iran (Oct),Iran/Israel,2.0,Brief Concern,Medium,High,1
+2025,Escalating Iran-Israel-USA Tensions,Middle East,8.0,Elevated Risk,High,High,12

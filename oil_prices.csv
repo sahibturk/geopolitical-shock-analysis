@@ -1,0 +1,27 @@
+date,brent_crude_usd,wti_crude_usd,event_flag,event_label
+2000-01-01,25.6,27.2,0,
+2001-01-01,24.3,25.9,1,9/11 Attacks
+2002-01-01,25.0,26.1,0,
+2003-01-01,28.9,31.1,1,Iraq War Begins
+2004-01-01,38.3,41.5,0,
+2005-01-01,54.4,56.6,0,
+2006-01-01,65.1,66.0,1,Israel-Lebanon War
+2007-01-01,72.4,72.3,0,
+2008-01-01,97.2,99.6,1,Global Financial Crisis
+2009-01-01,61.5,61.7,0,
+2010-01-01,79.5,79.4,0,
+2011-01-01,111.3,95.1,1,Arab Spring / Libya War
+2012-01-01,111.6,94.1,1,Iran Nuclear Sanctions
+2013-01-01,108.7,97.9,0,
+2014-01-01,99.0,93.2,1,ISIS Rise / Iraq Instability
+2015-01-01,52.4,48.7,0,
+2016-01-01,43.6,43.3,0,
+2017-01-01,54.2,50.9,0,
+2018-01-01,71.1,64.9,1,Iran Sanctions Renewed
+2019-01-01,64.0,57.0,1,Iran-Saudi Tensions / Aramco Attack
+2020-01-01,41.8,39.6,1,COVID-19 / Oil Price War
+2021-01-01,70.9,68.0,0,
+2022-01-01,100.9,94.5,1,Russia-Ukraine War
+2023-01-01,82.6,78.1,1,Israel-Hamas War Oct
+2024-01-01,80.5,76.2,1,Iran-Israel Direct Exchange Apr
+2025-01-01,78.3,74.1,1,Escalating Middle East Tensions
